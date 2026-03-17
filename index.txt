@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snack Adam | سناك آدم - القائمة الكاملة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Tajawal', sans-serif; scroll-behavior: smooth; }
+        .category-card:hover { transform: translateY(-5px); transition: 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <header class="bg-orange-600 text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Snack Adam</h1>
+            <div class="flex gap-2">
+                <a href="#menu" class="bg-white text-orange-600 px-4 py-1 rounded-full text-sm font-bold">المينيو</a>
+                <a href="tel:+212669444467" class="bg-orange-800 text-white px-4 py-1 rounded-full text-sm">اتصل</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative h-[40vh] bg-gray-900 flex items-center justify-center">
+        <img src="https://images.unsplash.com/photo-1512152272829-e3139592d56f?auto=format&fit=crop&w=1200&q=80" class="absolute inset-0 w-full h-full object-cover opacity-60" alt="Snack Adam Hero">
+        <div class="relative text-center text-white px-4">
+            <h2 class="text-3xl md:text-5xl font-bold mb-2">قائمة المأكولات</h2>
+            <p class="text-orange-200 italic">نكهات مراكشية أصيلة في انتظارك</p>
+        </div>
+    </section>
+
+    <div class="sticky top-[64px] bg-white border-b overflow-x-auto whitespace-nowrap z-40 py-3 shadow-sm">
+        <div class="container mx-auto px-4 flex gap-4 text-sm font-bold text-gray-600">
+            <a href="#main" class="hover:text-orange-600 border-b-2 border-transparent hover:border-orange-600 pb-1">الأطباق الرئيسية</a>
+            <a href="#fastfood" class="hover:text-orange-600 border-b-2 border-transparent hover:border-orange-600 pb-1">وجبات سريعة</a>
+            <a href="#vegetarian" class="hover:text-orange-600 border-b-2 border-transparent hover:border-orange-600 pb-1">نباتي</a>
+            <a href="#desserts" class="hover:text-orange-600 border-b-2 border-transparent hover:border-orange-600 pb-1">حلويات وعصائر</a>
+        </div>
+    </div>
+
+    <main class="container mx-auto px-4 py-12">
+
+        <section id="main" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-orange-800 border-r-4 border-orange-600 pr-3">🇲🇦 الأطباق الرئيسية</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden category-card">
+                    <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=500&q=80" class="w-full h-48 object-cover" alt="تاجين">
+                    <div class="p-4 text-right">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-bold">طاجين مغربي أصيل</span>
+                            <span class="text-orange-600 font-bold">45 DH</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">لحم طري مع البرقوق واللوز المحمص أو خضار الموسم.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="fastfood" class="mb-16 bg-orange-50 -mx-4 px-4 py-8 rounded-2xl">
+            <h3 class="text-2xl font-bold mb-8 text-orange-800 border-r-4 border-orange-600 pr-3">🍔 وجبات سريعة</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden category-card">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" class="w-full h-48 object-cover" alt="برجر">
+                    <div class="p-4 text-right">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-bold">برجر آدم الخاص</span>
+                            <span class="text-orange-600 font-bold">35 DH</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">لحم بقري طازج، جبن شيدر، وصلصة آدم السرية.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden category-card">
+                    <img src="https://images.unsplash.com/photo-1626700051175-656fc7ec689c?auto=format&fit=crop&w=500&q=80" class="w-full h-48 object-cover" alt="تاكوس">
+                    <div class="p-4 text-right">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-bold">تاكوس ميكس</span>
+                            <span class="text-orange-600 font-bold">40 DH</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">دجاج، كفتة، فريت، وصلصة الجبن الغنية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vegetarian" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-green-700 border-r-4 border-green-600 pr-3">🥗 خيارات نباتية</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="flex bg-white rounded-xl shadow-sm border border-green-100 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=200&q=80" class="w-32 h-32 object-cover" alt="سلطة">
+                    <div class="p-4 flex-1 text-right">
+                        <h4 class="font-bold text-lg text-green-800">سلطة مغربية متنوعة</h4>
+                        <p class="text-xs text-gray-500 mb-2 italic italic">نباتي بالكامل</p>
+                        <span class="text-green-700 font-bold">20 DH</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12 text-center">
+        <div class="container mx-auto px-4">
+            <p class="mb-4">تفضل بزيارتنا في المدينة العتيقة</p>
+            <p class="text-sm text-gray-400 mb-6">197 فندق فرنسا، رياض زيتون القديم، مراكش</p>
+            <div class="flex justify-center gap-6 mb-8">
+                <a href="#" class="text-2xl">📸</a>
+                <a href="#" class="text-2xl">📘</a>
+                <a href="#" class="text-2xl">💬</a>
+            </div>
+            <p class="text-xs text-gray-500">© 2026 Snack Adam. جميع الصور لأغراض توضيحية.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
